@@ -13,9 +13,9 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
-    "student.apps.StudentConfig",
-    "teacher.apps.TeacherConfig",
-    "common_data.apps.CommonDataConfig",
+    "student",
+    "teacher",
+    "common_data",
 ]
 
 MIDDLEWARE = [
